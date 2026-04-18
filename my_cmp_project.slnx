@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="my_cmp/my_cmp.csproj" />
+  <Project Path="my_cmp_tests/my_cmp_tests.csproj" />
+</Solution>
